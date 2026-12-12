@@ -3,7 +3,7 @@ An above average custom card for [Home Assistant](https://www.home-assistant.io/
 
 ## How to Install
 1. Open the "Marketplace" from Home Assistant Settings.
-2. Choose the "Add from link" option in the top right and add ["https://github.com/colino17/compact-weather-card"](https://github.com/colino17/average-environment-card)
+2. Choose the "Add from link" option in the top right and add [https://github.com/colino17/average-environment-card](https://github.com/colino17/average-environment-card)
 3. Install the newly added card in the same manner as any other Marketplace item.
 
 ## How to Configure
